@@ -1,0 +1,34 @@
+# The repository stores LF. Without this, a Windows working copy and a Linux
+# container disagree on every line, and a byte count of a text file depends on
+# the machine that wrote it.
+* text=auto eol=lf
+
+*.py       text eol=lf
+*.md       text eol=lf
+*.json     text eol=lf
+*.toml     text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.cff      text eol=lf
+*.in       text eol=lf
+*.lock     text eol=lf
+*.sh       text eol=lf
+*.sha256   text eol=lf
+*.lean     text eol=lf
+lean-toolchain text eol=lf
+Makefile   text eol=lf
+Dockerfile text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+
+# Generated lists: excluded from language statistics and collapsed in diffs.
+manifests/checksums/** linguist-generated=true
+requirements/*.lock    linguist-generated=true
+
+# Third-party licence texts are stored exactly as published, trailing blank
+# line included, so git's whitespace check does not apply to them.
+LICENSES/** -whitespace

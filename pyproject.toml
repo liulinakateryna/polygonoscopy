@@ -1,0 +1,33 @@
+[project]
+name = "polygonoscopy"
+version = "0.0.0"
+description = "A laboratory for image annotation research where every number carries its own chain of custody."
+requires-python = ">=3.12"
+authors = [{ name = "Kateryna Liulina" }]
+
+# The checks run in the image against a read-only copy of the repository,
+# so every cache goes to /tmp.
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+cache-dir = "/tmp/ruff"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "N", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["implementation", "tests"]
+cache_dir = "/tmp/mypy"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+# pycocotools and lxml ship no type information. The code that calls them
+# annotates what it returns.
+[[tool.mypy.overrides]]
+module = ["pycocotools.*", "lxml.*", "scipy.*"]
+ignore_missing_imports = true

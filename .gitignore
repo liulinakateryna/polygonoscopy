@@ -1,0 +1,54 @@
+# === Inputs ===
+# Input data and model weights never live in this repository. They are mounted
+# read-only from outside the tree (see .env.example) and named in manifests/.
+/data/
+/models/
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.zip
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# === Derived artifacts ===
+/derived/
+.lake/
+*.npy
+*.npz
+*.pkl
+
+# === Figures and reports (regenerable) ===
+*.png
+*.pdf
+
+# === Secrets ===
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*_sign
+*_sign.pub
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# === Editors and systems ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+# The build needs the lock file and the project files of formal/, nothing else.
+# Everything else reaches the container through the mounts of the Makefile.
+*
+!requirements/dev.lock
+!formal/lean-toolchain
+!formal/lakefile.toml
+!formal/lake-manifest.json

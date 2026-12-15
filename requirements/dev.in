@@ -1,0 +1,8 @@
+# Development tools, and the packages of the studies so that the tools check
+# them. The lock file pins every package with its hash: make lock regenerates
+# requirements/dev.lock from this file.
+-r run.in
+mypy
+pandas-stubs>=2.3,<2.4  # the stubs of the pandas release in run.in
+pytest
+ruff

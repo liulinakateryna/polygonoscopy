@@ -1,0 +1,15 @@
+# The packages that the studies import. The lock file pins every package with
+# its hash: make lock regenerates requirements/dev.lock from dev.in, which
+# includes this file.
+#
+# The versions are those of the Python environment that computed the outputs
+# of the annotation review paper on 2026-04-26. Their source is the install
+# date of each dist-info folder; docs/experiments.md names the gaps. scipy
+# 1.16.2 was installed on 2025-09-21 and computed the correlation on 2026-04-29.
+numpy==2.3.3
+opencv-python-headless==4.13.0.92
+pycocotools==2.0.11
+pandas==2.3.3
+lxml==6.1.3
+pillow==12.3.0
+scipy==1.16.2

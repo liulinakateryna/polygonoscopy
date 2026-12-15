@@ -1,0 +1,23 @@
+# One licence value only: the licence of the content, CC BY 4.0. The code is
+# MIT (LICENSE). A CFF list of licences would read as OR, not AND, so the split
+# is stated in README.md rather than here.
+cff-version: 1.2.0
+message: >-
+  If you use this software or its results, cite it with these metadata.
+title: polygonoscopy
+type: software
+abstract: >-
+  A laboratory for image annotation research where every number carries its
+  own chain of custody.
+authors:
+  - family-names: Liulina
+    given-names: Kateryna
+    orcid: "https://orcid.org/0009-0004-7572-6559"
+    affiliation: "Kharkiv National University of Radio Electronics, Kharkiv, Ukraine"
+license: CC-BY-4.0
+repository-code: "https://github.com/liulinakateryna/polygonoscopy"
+keywords:
+  - image annotation
+  - computer vision
+  - data quality
+  - reproducibility
