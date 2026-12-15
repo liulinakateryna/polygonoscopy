@@ -9,7 +9,7 @@
 id = "metadata-preservation"
 version = 1
 date = "2026-12-15"
-status = "draft"
+status = "approved"
 
 [question]
 text = """For each annotation format: which of the 12 metadata fields has a named slot \
