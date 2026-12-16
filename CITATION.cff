@@ -8,7 +8,8 @@ title: polygonoscopy
 type: software
 abstract: >-
   A laboratory for image annotation research where every number carries its
-  own chain of custody.
+  own chain of custody. The HAIT review article cites its metadata
+  preservation study.
 authors:
   - family-names: Liulina
     given-names: Kateryna

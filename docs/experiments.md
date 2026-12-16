@@ -20,6 +20,24 @@
 
 `metrics.py` defines each metric. The study runs no model.
 
+### Reproduce the record
+
+The HAIT review article cites `runs/20261215-hait-v4-pipeline-output-metadata-preservation-00a0df7/`.
+
+1. Put the inputs under DATA at the paths of `manifests/`. COCO val2017 comes from
+   `http://images.cocodataset.org/zips/val2017.zip`. The pipeline output is not in this repository.
+2. Copy `.env.example` to `.env` and set DATA and DERIVED. Run `make image` and `make check`.
+3. Write the file list of the record as a checksum list:
+
+   ```
+   python3 -c "import json, sys; [print(f'{h} *{p}') for p, h in json.load(open(sys.argv[1]))['files'].items()]" \
+       runs/20261215-hait-v4-pipeline-output-metadata-preservation-00a0df7/results.json > /tmp/record.sha256
+   ```
+
+4. Run `make metadata-preservation-check GOLDEN=/tmp/record.sha256`. It prints
+   "every file equals record.sha256" when each of the 160 files is equal.
+5. Run `make lean-image` and `make lean`. `lean-map-annotation-review.md` maps the paper to the theorems.
+
 ### Slices
 
 - `implementation/masks/`: decoding of a COCO RLE, and conversion between a mask and a polygon.
