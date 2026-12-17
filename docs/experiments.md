@@ -69,6 +69,9 @@ The HAIT review article cites `runs/20261215-hait-v4-pipeline-output-metadata-pr
   run, as their dist-info dates show. pandas, lxml and Pillow were upgraded after the run, and
   their earlier versions are not known. The earlier run used Python 3.13 and opencv-python; the
   image uses Python 3.12 and opencv-python-headless. The outputs agree bit for bit.
+- Pillow 13.0.0 replaces 12.3.0, the version of the record: 13.0.0 fixes the security
+  advisories of 12.3.0. The study takes only the image size from Pillow. The 160 files of the
+  record agree bit for bit.
 - The pipeline ran on a GPU that no longer works. This study does not repeat it.
 - The correlation reads the mask IoU back from the CSV file with the default float parser of
   pandas. In 171 of the 397 Cityscapes objects, the value read is one bit off the value written.
